@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "gPgeuRBMV03bqyEMTCfOB9HZDbXBMS1Yx3qevyGPJOo=",
+  "Source": "TaxiBackend",
+  "BasePath": "_content/TaxiBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,76 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\aadhaar_11d44b8066f44025beeb0d6eca2a709c.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaxiBackend</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaxiBackend</BasePath>
+      <RelativePath>uploads/drivers/5b6e0c35-4336-42a7-9803-9d686eae515c/aadhaar_11d44b8066f44025beeb0d6eca2a709c.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>sfl899m9q7</Fingerprint>
+      <Integrity>iCveWMKnCztWF54Ep5bz5mRU6ZuH0gdWdadw1CNIGok=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\aadhaar_11d44b8066f44025beeb0d6eca2a709c.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\driving_license_262223834b164f9ea060bfcf293bba1b.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaxiBackend</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaxiBackend</BasePath>
+      <RelativePath>uploads/drivers/5b6e0c35-4336-42a7-9803-9d686eae515c/driving_license_262223834b164f9ea060bfcf293bba1b.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>sfl899m9q7</Fingerprint>
+      <Integrity>iCveWMKnCztWF54Ep5bz5mRU6ZuH0gdWdadw1CNIGok=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\driving_license_262223834b164f9ea060bfcf293bba1b.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\insurance_0899c99596784bcda25c95db1671de08.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaxiBackend</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaxiBackend</BasePath>
+      <RelativePath>uploads/drivers/5b6e0c35-4336-42a7-9803-9d686eae515c/insurance_0899c99596784bcda25c95db1671de08.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>sfl899m9q7</Fingerprint>
+      <Integrity>iCveWMKnCztWF54Ep5bz5mRU6ZuH0gdWdadw1CNIGok=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\insurance_0899c99596784bcda25c95db1671de08.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\rc_book_c09869a2a742490ea4da5b20f515ab1c.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaxiBackend</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaxiBackend</BasePath>
+      <RelativePath>uploads/drivers/5b6e0c35-4336-42a7-9803-9d686eae515c/rc_book_c09869a2a742490ea4da5b20f515ab1c.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>sfl899m9q7</Fingerprint>
+      <Integrity>iCveWMKnCztWF54Ep5bz5mRU6ZuH0gdWdadw1CNIGok=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\drivers\5b6e0c35-4336-42a7-9803-9d686eae515c\rc_book_c09869a2a742490ea4da5b20f515ab1c.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>
